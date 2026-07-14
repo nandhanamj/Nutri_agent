@@ -1,0 +1,72 @@
+# ============================================================
+# NutriAgent .gitignore
+# ============================================================
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables (IMPORTANT)
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Flask
+instance/
+.webassets-cache/
+
+# Static cache (optional)
+static/uploads/
+static/generated/
+
+# Secrets
+*.pem
+*.key
+*.crt
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# MyPy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Pyright
+.pyright/
+
+# dotenv examples should be tracked
+!.env.example
